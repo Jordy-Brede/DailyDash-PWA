@@ -1,0 +1,27 @@
+body {
+  background: #f5f7fb;
+  font-family: "Roboto", sans-serif;
+  min-height: 100vh;
+}
+
+.brand-logo {
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+#offlineBanner {
+  margin-bottom: 1rem;
+}
+
+.card .card-image img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.collection .collection-item .secondary-content {
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .card .card-image img { height: 130px; }
+}
